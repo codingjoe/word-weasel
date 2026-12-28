@@ -27,41 +27,99 @@ runs:
       env:
         TEXT: ${{ inputs.text }}
         WORDLIST: |
+          - actually
+          - adequate
+          - amazing
           - amend
+          - anything
+          - anyway
+          - apparently
+          - appropriate
+          - arguably
+          - awesome
+          - basically
+          - better
+          - certainly
           - clean
           - clearly
           - completely
+          - comprehensive
+          - convenient
           - correct
+          - decent
+          - definitely
+          - efficiently
           - enhance
+          - essentially
+          - everything
           - exceedingly
           - excellent
           - extremely
+          - facilitate
           - fairly
           - few
+          - frankly
+          - handful
+          - honestly
+          - hopefully
           - huge
           - improve
           - interestingly
+          - intuitive
           - largely
+          - literally
+          - lots
           - many
+          - maybe
+          - merely
           - modernize
           - mostly
+          - much
+          - numerous
           - obviously
+          - okay
           - optimize
+          - overhaul
+          - perhaps
+          - plenty
           - polish
+          - possibly
+          - probably
           - proper
           - quite
+          - really
+          - reasonable
           - refactor
           - relatively
           - remarkably
+          - revamp
           - revise
           - rework
+          - seamless
+          - seamlessly
+          - seemingly
           - several
           - significantly
+          - simplify
+          - simply
+          - somehow
+          - something
+          - somewhat
+          - straightforward
           - streamline
+          - stuff
           - substantially
+          - suitable
+          - surely
           - surprisingly
+          - thorough
           - tidy
           - tiny
+          - truly
+          - tweak
+          - utilize
+          - utterly
           - various
           - vast
           - very
+          - worse
