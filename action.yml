@@ -7,14 +7,23 @@ inputs:
   text:
     description: 'Text to lint for ambiguous words'
     required: true
+  ignore:
+    description: 'Words to ignore, separated by commas, spaces, or newlines'
+    required: false
+    default: ''
 runs:
   using: "composite"
   steps:
     - run: |
         # Lint PR title and description for ambiguous words
         EXIT_CODE=0
+        IGNORE=" $(tr -s '[:space:],' ' ' <<<"$IGNORE") "
         for WORD in $(yq -r '.[]' <<<"$WORDLIST")
           do
+          if [[ "$IGNORE" == *" $WORD "* ]]
+          then
+            continue
+          fi
           if [[ "$TEXT" =~ (^|[^a-zA-Z])"$WORD"([^a-zA-Z]|$) ]]
           then
             echo "::error::'$WORD' is too vague or ambiguous. Please rephrase."
@@ -26,6 +35,7 @@ runs:
       shell: bash
       env:
         TEXT: ${{ inputs.text }}
+        IGNORE: ${{ inputs.ignore }}
         WORDLIST: |
           - actually
           - adequate
