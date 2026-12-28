@@ -27,10 +27,14 @@ runs:
       env:
         TEXT: ${{ inputs.text }}
         WORDLIST: |
+          - abundant
+          - accurate
           - actually
           - adequate
+          - adjust
           - amazing
           - amend
+          - ample
           - anything
           - anyway
           - apparently
@@ -39,59 +43,120 @@ runs:
           - awesome
           - basically
           - better
+          - bolster
           - certainly
+          - chiefly
           - clean
+          - cleanse
+          - clearer
           - clearly
           - completely
           - comprehensive
+          - considerably
           - convenient
           - correct
+          - countless
           - decent
           - definitely
+          - dramatically
+          - easier
+          - easily
+          - easy
           - efficiently
+          - effortless
+          - effortlessly
+          - elegant
+          - elevate
           - enhance
+          - enormous
+          - enormously
+          - entirely
           - essentially
           - everything
+          - evidently
           - exceedingly
           - excellent
+          - extraordinary
           - extremely
           - facilitate
           - fairly
+          - fantastic
           - few
+          - foster
           - frankly
+          - genuinely
+          - gigantic
+          - great
+          - greatly
           - handful
+          - harmonize
           - honestly
           - hopefully
           - huge
+          - hugely
+          - ideally
+          - immense
+          - immensely
+          - important
+          - impressive
+          - impressively
           - improve
+          - incredible
           - interestingly
           - intuitive
           - largely
+          - leverage
+          - likely
           - literally
           - lots
           - many
+          - markedly
+          - massive
           - maybe
           - merely
+          - microscopic
+          - minuscule
           - modernize
           - mostly
           - much
+          - myriad
+          - noticeably
           - numerous
           - obviously
+          - often
           - okay
           - optimize
           - overhaul
+          - painless
+          - painlessly
+          - patently
+          - perform
           - perhaps
+          - phenomenal
+          - plainly
           - plenty
           - polish
           - possibly
+          - powerful
+          - predominantly
+          - preferred
+          - principally
           - probably
           - proper
           - quite
           - really
           - reasonable
+          - reassess
+          - reconsider
           - refactor
+          - refine
           - relatively
+          - reliably
           - remarkably
+          - reshuffle
+          - restructure
+          - rethink
+          - retool
           - revamp
           - revise
           - rework
@@ -99,6 +164,7 @@ runs:
           - seamlessly
           - seemingly
           - several
+          - shorten
           - significantly
           - simplify
           - simply
@@ -107,19 +173,31 @@ runs:
           - somewhat
           - straightforward
           - streamline
+          - strikingly
           - stuff
+          - stunning
           - substantially
+          - sufficient
           - suitable
           - surely
           - surprisingly
           - thorough
+          - thoroughly
           - tidy
           - tiny
+          - tremendous
           - truly
           - tweak
+          - unmistakably
+          - unquestionably
           - utilize
           - utterly
           - various
           - vast
+          - vastly
+          - versatile
           - very
+          - wholly
+          - wonderful
           - worse
+          - wrong
