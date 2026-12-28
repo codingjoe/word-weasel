@@ -38,3 +38,18 @@ jobs:
         with:
           text: ${{ github.event.pull_request.body }}
 ```
+
+### Ignore words
+
+GitHub Actions inputs are strings. To ignore words, put each word on a new line:
+
+```yaml
+      - uses: codingjoe/word-weasel@v1
+        with:
+          text: ${{ github.event.pull_request.title }}
+          ignore: |
+            word1
+            word2
+```
+
+You can also separate words with commas or spaces.
