@@ -1,15 +1,14 @@
 # Word Weasel
 
-**Write better PRs and commit messages.**
+**Flag vague words in PR titles, descriptions, and docs.**
 
-Word Weasel is a GitHub Action that helps you write better pull request titles and descriptions by analyzing them for clarity, conciseness, and overall quality.
-It provides suggestions to improve your writing, ensuring that your PRs are easy to understand and review.
+Word Weasel is a GitHub Action that checks text against a wordlist of vague or ambiguous terms. It fails when a listed term appears and reports the term as a GitHub annotation.
 
 ## Usage
 
 ```yaml
 # .github/workflows/pull-rqeuest.yml
-# Write better PRs and commit messages
+# Flag vague words in PR titles and descriptions
 name: "Word Weasel"
 on:
   pull_request:
