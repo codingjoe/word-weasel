@@ -27,14 +27,10 @@ runs:
       env:
         TEXT: ${{ inputs.text }}
         WORDLIST: |
-          - abundant
-          - accurate
           - actually
           - adequate
-          - adjust
           - amazing
           - amend
-          - ample
           - anything
           - anyway
           - apparently
@@ -43,11 +39,9 @@ runs:
           - awesome
           - basically
           - better
-          - bolster
           - certainly
           - chiefly
           - clean
-          - cleanse
           - clearer
           - clearly
           - completely
@@ -61,12 +55,10 @@ runs:
           - dramatically
           - easier
           - easily
-          - easy
           - efficiently
           - effortless
           - effortlessly
           - elegant
-          - elevate
           - enhance
           - enormous
           - enormously
@@ -76,20 +68,16 @@ runs:
           - evidently
           - exceedingly
           - excellent
-          - extraordinary
           - extremely
           - facilitate
           - fairly
           - fantastic
           - few
-          - foster
           - frankly
           - genuinely
           - gigantic
-          - great
           - greatly
           - handful
-          - harmonize
           - honestly
           - hopefully
           - huge
@@ -97,7 +85,6 @@ runs:
           - ideally
           - immense
           - immensely
-          - important
           - impressive
           - impressively
           - improve
@@ -105,17 +92,12 @@ runs:
           - interestingly
           - intuitive
           - largely
-          - leverage
-          - likely
           - literally
           - lots
           - many
           - markedly
-          - massive
           - maybe
           - merely
-          - microscopic
-          - minuscule
           - modernize
           - mostly
           - much
@@ -130,16 +112,12 @@ runs:
           - painless
           - painlessly
           - patently
-          - perform
           - perhaps
-          - phenomenal
           - plainly
           - plenty
           - polish
           - possibly
-          - powerful
           - predominantly
-          - preferred
           - principally
           - probably
           - proper
@@ -149,7 +127,6 @@ runs:
           - reassess
           - reconsider
           - refactor
-          - refine
           - relatively
           - reliably
           - remarkably
@@ -177,7 +154,6 @@ runs:
           - stuff
           - stunning
           - substantially
-          - sufficient
           - suitable
           - surely
           - surprisingly
@@ -197,7 +173,5 @@ runs:
           - vastly
           - versatile
           - very
-          - wholly
           - wonderful
           - worse
-          - wrong
