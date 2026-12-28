@@ -48,8 +48,8 @@ GitHub Actions inputs are strings. To ignore words, put each word on a new line:
         with:
           text: ${{ github.event.pull_request.title }}
           ignore: |
-            clean
-            proper
+            word1
+            word2
 ```
 
 You can also separate words with commas or spaces.
